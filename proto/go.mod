@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	cloud.google.com/go/longrunning v1.6.0
-	github.com/AndreiCocan/aip v0.0.0
+	github.com/AndreiCocan/aip v0.0.0-20261231163041-93859b009e84
 	github.com/google/go-cmp v0.7.0
 	google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb
