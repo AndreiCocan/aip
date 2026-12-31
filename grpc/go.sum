@@ -1,5 +1,9 @@
 cloud.google.com/go/longrunning v1.6.0 h1:Bq/qwA7qNnSniVX0MUiy+VxUkLL/6b2tS33Zup29nVU=
 cloud.google.com/go/longrunning v1.6.0/go.mod h1:4LCDE2kCTCkPpOOYBC5V4lMK48reUYaLPy6tHryhbDI=
+github.com/AndreiCocan/aip v0.0.0-20261231163041-93859b009e84 h1:5hy6AD9JDLz1kWRyurEf/ZU0Hn1zkKmlQoNWbV7VTyA=
+github.com/AndreiCocan/aip v0.0.0-20261231163041-93859b009e84/go.mod h1:7NKdhj4QQOIjXG2vEs9o8akxkc8Sgz0I0vwfaHMtH68=
+github.com/AndreiCocan/aip/proto v0.0.0-20261231163435-34b7b37dea41 h1:hrmCmLKUWHWFNwj/JeVbPT04/7r0Nl7gqFe3aRg2+To=
+github.com/AndreiCocan/aip/proto v0.0.0-20261231163435-34b7b37dea41/go.mod h1:yDKpLLL0hMR0irwvbQT+2p8OBhsYRKmV6lCpz/BwcRc=
 github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek=
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=

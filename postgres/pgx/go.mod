@@ -3,8 +3,8 @@ module github.com/AndreiCocan/aip/postgres/pgx
 go 1.26.0
 
 require (
-	github.com/AndreiCocan/aip v0.0.0
-	github.com/AndreiCocan/aip/postgres v0.0.0
+	github.com/AndreiCocan/aip v0.0.0-20261231163041-93859b009e84
+	github.com/AndreiCocan/aip/postgres v0.0.0-20261231163435-34b7b37dea41
 	github.com/google/go-cmp v0.7.0
 	github.com/jackc/pgx/v5 v5.14.1
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
